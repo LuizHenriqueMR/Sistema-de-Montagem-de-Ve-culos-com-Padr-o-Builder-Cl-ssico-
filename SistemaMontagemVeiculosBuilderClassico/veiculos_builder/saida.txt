@@ -1,0 +1,20 @@
+=== VEiCULO 1 ===
+Tipo: Carro
+Motor: Motor 1.6 Flex
+Transmissao: Automatica de 6 marchas
+Cor: Prata
+Rodas: 4
+
+=== VE?CULO 2 ===
+Tipo: Caminhao
+Motor: Motor Diesel 6.7
+Transmissao: Manual reforcada de 12 marchas
+Cor: Branco
+Rodas: 6
+
+=== VE?CULO 3 ===
+Tipo: Moto
+Motor: Motor 250cc
+Transmissao: Manual de 5 marchas
+Cor: Vermelha
+Rodas: 2
